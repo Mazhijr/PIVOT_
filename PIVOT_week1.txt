@@ -1,0 +1,65 @@
+Linux for Robotics - Unit 1
+
+I. LINUX
+	Linux = free open source operating system
+	A. Why learn Linux?
+		1. Robotics Development
+			a. ROS(Robotics Operating System) primarily supported by Linux.
+		2. Diverse
+			a. Servers run Linux to communicate.
+			b. airplane, automobile entertainment systems.
+			c. androids
+		3. Versatility
+			a. availble under the GNU GPL license -> freely used
+			b. community based
+		4. Security
+
+II. Demo
+	A. Bash
+		1. Definition = bash scripts are used for creating programs for Linux.
+		2. Web Shell = regular Linux shell that runs on web browser.
+		3. Shell allows you to communicate w/ the Linux system
+	B. Arguments
+		* forward: move the BB8 robot forward.
+		* rotate: rotate the BB8 robot on its own axis.
+		* stop: will make the BB8 stop whatever action it is doing.
+
+Linux for Robotics - Unit 2
+
+2.1 Navigating Through The Filesystem
+
+	- Folders (directories) store files, files store data
+
+2.1.1 Command "cd"
+	- cd allows you to go into a specific directory.
+		e.g. cd /home/user/catkin_ws/src/linux_course_files/move_bb8_pkg/src/
+
+	- "pwd" - allows you check the current path you are on.
+	- /home/ can be abbreviated by using the character "~".
+	
+2.1.2 Command "ls"
+	- ls is used for seeing all the contents of a folder or directory.
+	* When you are in a file for this particular project you can run the script by using "python move_bb8_circle.py"
+	- Going back to the original script "user:~$" use "cd /home/user
+
+2.1.3 Command "ls -la" & Hidden Folder or File
+	-ls -la helps you find the hidden folders
+	A. hidden folder or file = a folder or file that filesystem utilities (like ls) do not display by default when showing a directory listing.
+		- They are not directly created by the user.
+	B. Any folder or file that starts with a dot (.), is treated as hidden.
+
+2.1.4 Getting Info About Commands
+	- "ls --help" = allows you to see all the options available for the ls command.
+		a. including the (-a) which gives you all
+	
+Linux for Robotics - Unit 3: Move a Robot
+-Exercise 2.1- Find the Python file named move_bb8_forward_backward.py
+
+-Solution-
+user:~$ cd ~/catkin_ws/src/linux_course_files/move_bb8_pkg/src/
+$ python move_bb8_forward_backward.py
+
+
+
+
+			
